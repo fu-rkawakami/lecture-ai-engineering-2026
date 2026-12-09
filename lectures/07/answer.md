@@ -224,11 +224,11 @@ AWS CLIでliveを2に変更すると、planに2 → 1の差分が出た。Terraf
 - `terraform destroy` の最後の行：\
 `Destroy complete! Resources: 37 destroyed.`
 - state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：\
-AWS アカウント : xxxxxxxx
-state バケット : simplechat-tfstate-680913093693-us-east-1
-
-state に管理中のリソースはありません。
-削除するには、バケット名を入力してください: simplechat-tfstate-680913093693-us-east-1
-Versions: 43 件を削除しました。
-DeleteMarkers: 27 件を削除しました。
-バケット simplechat-tfstate-680913093693-us-east-1 を削除しました。
+AWS アカウント : xxxxxxxx\
+state バケット : simplechat-tfstate-680913093693-us-east-1\
+\
+state に管理中のリソースはありません。\
+削除するには、バケット名を入力してください: simplechat-tfstate-680913093693-us-east-1\
+Versions: 43 件を削除しました。\
+DeleteMarkers: 27 件を削除しました。\
+バケット simplechat-tfstate-680913093693-us-east-1 を削除しました。\
